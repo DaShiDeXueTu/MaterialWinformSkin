@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "PrismUI.Demo/1.0.0": {
+        "dependencies": {
+          "PrismUI.WinForms": "1.0.0"
+        },
+        "runtime": {
+          "PrismUI.Demo.dll": {}
+        }
+      },
+      "PrismUI.WinForms/1.0.0": {
+        "runtime": {
+          "PrismUI.WinForms.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PrismUI.Demo/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "PrismUI.WinForms/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
